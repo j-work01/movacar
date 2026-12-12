@@ -1,11 +1,11 @@
 {
-  "startedAt": "2026-11-23T13:34:19.345Z",
-  "finishedAt": "2026-11-23T13:36:04.588Z",
+  "startedAt": "2026-12-12T06:46:18.425Z",
+  "finishedAt": "2026-12-12T06:49:22.363Z",
   "ok": true,
   "error": null,
   "warnings": [],
-  "cities": 86,
+  "cities": 129,
   "failedCities": [],
-  "offers": 804,
-  "dataFetchedAt": "2026-11-23T13:36:04.588Z"
+  "offers": 526,
+  "dataFetchedAt": "2026-12-12T06:49:22.363Z"
 }
